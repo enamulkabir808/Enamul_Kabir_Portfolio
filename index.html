@@ -1,0 +1,2206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enamul Kabir | Data Analyst · Fintech & BI</title>
+<meta name="description" content="Enamul Kabir, Data Analyst in Dhaka. 6+ years turning fintech and e-commerce transaction data into dashboards, automation and business decisions. SQL, Python, Apache Superset, Power BI.">
+<meta property="og:title" content="Enamul Kabir | Data Analyst · Fintech & BI">
+<meta property="og:description" content="Turning 8M+ monthly transactions into business decisions. SQL · Python · Apache Superset · Power BI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enamulkabir808.github.io/">
+<meta property="og:image" content="https://enamulkabir808.github.io/assets/executive-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="photo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Full Glassmorphism Theme — Luminous Cyan / Indigo / Violet Aurora (Day Mode) */
+  --bg: #C8E2FF;
+  --bg2: #B8D8FF;
+  --bg-mesh:
+    radial-gradient(circle at 12% 14%, rgba(0, 210, 255, 0.45), transparent 38%),
+    radial-gradient(circle at 86% 20%, rgba(124, 58, 237, 0.34), transparent 42%),
+    radial-gradient(circle at 75% 78%, rgba(14, 165, 233, 0.40), transparent 45%),
+    radial-gradient(circle at 20% 82%, rgba(99, 102, 241, 0.30), transparent 44%),
+    linear-gradient(135deg, #CBE5FF 0%, #B8D5FF 48%, #C6E8FF 100%);
+  --box-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.56) 0%, rgba(255, 255, 255, 0.30) 100%);
+  --box-border: rgba(255, 255, 255, 0.78);
+  --box-glow:
+    0 22px 50px -12px rgba(15, 39, 71, 0.16),
+    0 4px 18px -2px rgba(14, 165, 233, 0.12),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.45);
+  --box-hover-glow:
+    0 32px 68px -10px rgba(37, 99, 235, 0.28),
+    0 12px 32px -4px rgba(14, 165, 233, 0.22),
+    inset 0 2px 2px rgba(255, 255, 255, 1);
+  --card: linear-gradient(145deg, rgba(255, 255, 255, 0.66) 0%, rgba(255, 255, 255, 0.40) 100%);
+  --card-alt: rgba(255, 255, 255, 0.46);
+  --ink: #0B1E3B;
+  --muted: #344B6E;
+  --line: rgba(255, 255, 255, 0.68);
+  --navy: #0B1F3F;
+  --blue: #1D4ED8;
+  --cyan: #0284C7;
+  --pink: #FF2A85;
+  --neon-cyan: #00F2FE;
+  --green: #15803D;
+  --amber: #D97706;
+  --grad: linear-gradient(120deg, #2563EB, #06B6D4);
+  --rainbow: linear-gradient(90deg, #00F2FE, #3B82F6, #8B5CF6, #EC4899, #F59E0B, #10B981, #00F2FE);
+  --shadow:
+    0 10px 28px -6px rgba(15, 39, 71, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+/* Creative Deep Sapphire, Cyan & Violet Frosted Glassmorphism (Night Mode — NEVER Black) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11244D;
+    --bg2: #173063;
+    --bg-mesh:
+      radial-gradient(circle at 14% 16%, rgba(6, 182, 212, 0.36), transparent 40%),
+      radial-gradient(circle at 86% 22%, rgba(139, 92, 246, 0.36), transparent 44%),
+      radial-gradient(circle at 76% 82%, rgba(37, 99, 235, 0.34), transparent 46%),
+      radial-gradient(circle at 20% 80%, rgba(236, 72, 153, 0.22), transparent 45%),
+      linear-gradient(140deg, #0E1F42 0%, #162E5E 50%, #122752 100%);
+    --box-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.06) 100%);
+    --box-border: rgba(186, 230, 253, 0.34);
+    --box-glow:
+      0 24px 55px -12px rgba(6, 15, 38, 0.65),
+      0 6px 22px -2px rgba(34, 211, 238, 0.16),
+      inset 0 1.5px 1px rgba(255, 255, 255, 0.32),
+      inset 0 -1px 1px rgba(148, 197, 255, 0.12);
+    --box-hover-glow:
+      0 34px 75px -10px rgba(14, 165, 233, 0.38),
+      0 12px 34px -4px rgba(236, 72, 153, 0.26),
+      inset 0 1.5px 2px rgba(255, 255, 255, 0.5);
+    --card: linear-gradient(145deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.07) 100%);
+    --card-alt: rgba(255, 255, 255, 0.11);
+    --ink: #F2F7FF;
+    --muted: #C2D4F0;
+    --line: rgba(186, 230, 253, 0.26);
+    --navy: #FFFFFF;
+    --blue: #60A5FA;
+    --cyan: #38BDF8;
+    --green: #4ADE80;
+    --shadow:
+      0 12px 30px -6px rgba(5, 14, 35, 0.5),
+      inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #11244D;
+  --bg2: #173063;
+  --bg-mesh:
+    radial-gradient(circle at 14% 16%, rgba(6, 182, 212, 0.36), transparent 40%),
+    radial-gradient(circle at 86% 22%, rgba(139, 92, 246, 0.36), transparent 44%),
+    radial-gradient(circle at 76% 82%, rgba(37, 99, 235, 0.34), transparent 46%),
+    radial-gradient(circle at 20% 80%, rgba(236, 72, 153, 0.22), transparent 45%),
+    linear-gradient(140deg, #0E1F42 0%, #162E5E 50%, #122752 100%);
+  --box-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.06) 100%);
+  --box-border: rgba(186, 230, 253, 0.34);
+  --box-glow:
+    0 24px 55px -12px rgba(6, 15, 38, 0.65),
+    0 6px 22px -2px rgba(34, 211, 238, 0.16),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.32),
+    inset 0 -1px 1px rgba(148, 197, 255, 0.12);
+  --box-hover-glow:
+    0 34px 75px -10px rgba(14, 165, 233, 0.38),
+    0 12px 34px -4px rgba(236, 72, 153, 0.26),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.5);
+  --card: linear-gradient(145deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.07) 100%);
+  --card-alt: rgba(255, 255, 255, 0.11);
+  --ink: #F2F7FF;
+  --muted: #C2D4F0;
+  --line: rgba(186, 230, 253, 0.26);
+  --navy: #FFFFFF;
+  --blue: #60A5FA;
+  --cyan: #38BDF8;
+  --green: #4ADE80;
+  --shadow:
+    0 12px 30px -6px rgba(5, 14, 35, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; overflow-x: hidden; }
+body {
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+  background-color: var(--bg);
+  background-image: var(--bg-mesh);
+  color: var(--ink);
+  line-height: 1.6;
+  font-size: 16px;
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+.serif { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; }
+.grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+/* ==========================================================================
+   HEADER: Fixed Top Row (Excel Freeze Style) + 18% Opacity on Scroll
+   ========================================================================== */
+header {
+  position: fixed;
+  top: 12px;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  padding: 0 20px;
+  transition: opacity 0.32s ease, transform 0.32s ease;
+}
+/* When scrolling down, fade header to 18% opacity so it never looks cluttered over cards; restore to 100% on hover/focus */
+header.is-scrolled {
+  opacity: 0.18;
+}
+header.is-scrolled:hover,
+header.is-scrolled:focus-within {
+  opacity: 1;
+}
+.header-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: var(--box-bg);
+  border: 1.5px solid var(--box-border);
+  border-radius: 20px;
+  box-shadow: var(--box-glow);
+  padding: 8px 18px;
+}
+main#top {
+  padding-top: 76px;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 46px;
+}
+.logo {
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -0.4px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.logo span { color: var(--blue); }
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+/* Glass nav button with Rainbow (রংধনু) hover effect */
+.nav-glass-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  padding: 0 16px;
+  border-radius: 11px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--box-border);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+  white-space: nowrap;
+  z-index: 1;
+}
+.nav-glass-btn::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: var(--rainbow);
+  background-size: 300% 100%;
+  border-radius: inherit;
+  z-index: -2;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: rainbowShift 3.2s linear infinite;
+}
+.nav-glass-btn::after {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  border-radius: 9.5px;
+  background: var(--card-alt);
+  backdrop-filter: blur(8px);
+  z-index: -1;
+}
+.nav-glass-btn:hover,
+.nav-glass-btn.active {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 8px 20px -4px rgba(59, 130, 246, 0.35), 0 4px 14px -2px rgba(236, 72, 153, 0.28);
+}
+.nav-glass-btn:hover::before,
+.nav-glass-btn.active::before {
+  opacity: 1;
+}
+@keyframes rainbowShift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+.nav-r {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ==========================================================================
+   DAY / NIGHT INTERACTIVE SKY TOGGLE BUTTON (With "Night" Watermark & Last in Header)
+   ========================================================================== */
+.sky-toggle {
+  position: relative;
+  width: 78px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  background: linear-gradient(180deg, #4CA1E8 0%, #7EC4F8 60%, #AEDDFF 100%);
+  box-shadow: inset 0 2px 6px rgba(12, 45, 92, 0.28), 0 4px 12px rgba(37, 99, 235, 0.20);
+  cursor: pointer;
+  overflow: hidden;
+  padding: 0;
+  flex-shrink: 0;
+  transition: background 0.45s ease, box-shadow 0.45s ease, border-color 0.45s ease;
+}
+:root[data-theme="dark"] .sky-toggle {
+  background: linear-gradient(180deg, #0D1B38 0%, #1B3364 65%, #25437E 100%);
+  border-color: rgba(147, 197, 253, 0.5);
+  box-shadow: inset 0 2px 7px rgba(3, 9, 26, 0.75), 0 4px 14px rgba(34, 211, 238, 0.25);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .sky-toggle {
+    background: linear-gradient(180deg, #0D1B38 0%, #1B3364 65%, #25437E 100%);
+    border-color: rgba(147, 197, 253, 0.5);
+    box-shadow: inset 0 2px 7px rgba(3, 9, 26, 0.75), 0 4px 14px rgba(34, 211, 238, 0.25);
+  }
+}
+/* Subtle Watermark Label inside Toggle Button ("Night") */
+.sky-toggle .wm-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 9px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: rgba(11, 31, 63, 0.62);
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.65);
+  pointer-events: none;
+  z-index: 4;
+  transition: all 0.35s ease;
+}
+:root[data-theme="dark"] .sky-toggle .wm-label {
+  justify-content: flex-start;
+  padding-left: 10px;
+  padding-right: 0;
+  color: rgba(226, 240, 255, 0.72);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .sky-toggle .wm-label {
+    justify-content: flex-start;
+    padding-left: 10px;
+    padding-right: 0;
+    color: rgba(226, 240, 255, 0.72);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+  }
+}
+/* Sliding orb */
+.sky-toggle .orb {
+  position: absolute;
+  top: 3px;
+  left: 4px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #FFFFFF, #F0F7FF 75%, #D8EAFF 100%);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.95), 0 2px 6px rgba(15, 39, 71, 0.3);
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.45s ease, box-shadow 0.45s ease;
+  z-index: 3;
+}
+/* Golden sun on the right in Day mode */
+.sky-toggle .mini-sun {
+  position: absolute;
+  right: 12px;
+  top: 9px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #FFF3A1 0%, #FFD447 70%, #F59E0B 100%);
+  box-shadow: 0 0 10px rgba(253, 224, 71, 0.9);
+  opacity: 0.45;
+  transition: transform 0.4s ease, opacity 0.35s ease;
+  z-index: 1;
+}
+/* Fluffy clouds along bottom in Day mode */
+.sky-toggle .clouds {
+  position: absolute;
+  inset: auto 0 -4px 0;
+  height: 14px;
+  background:
+    radial-gradient(circle at 18px 10px, rgba(255,255,255,0.92) 7px, transparent 8px),
+    radial-gradient(circle at 32px 11px, rgba(255,255,255,0.88) 8px, transparent 9px),
+    radial-gradient(circle at 48px 10px, rgba(255,255,255,0.92) 7px, transparent 8px),
+    radial-gradient(circle at 63px 11px, rgba(255,255,255,0.88) 8px, transparent 9px);
+  transition: transform 0.4s ease, opacity 0.35s ease;
+  z-index: 2;
+}
+/* Twinkling stars in Night mode */
+.sky-toggle .stars {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  z-index: 1;
+}
+.sky-toggle .stars i {
+  position: absolute;
+  background: #FFFFFF;
+  border-radius: 50%;
+  box-shadow: 0 0 5px #FFF;
+}
+.sky-toggle .stars i:nth-child(1) { width: 2.5px; height: 2.5px; left: 12px; top: 7px; }
+.sky-toggle .stars i:nth-child(2) { width: 2px; height: 2px; left: 26px; top: 20px; }
+.sky-toggle .stars i:nth-child(3) { width: 2.5px; height: 2.5px; left: 36px; top: 8px; }
+.sky-toggle .stars i:nth-child(4) { width: 2px; height: 2px; left: 18px; top: 23px; }
+
+:root[data-theme="dark"] .sky-toggle .orb {
+  transform: translateX(42px);
+  background: radial-gradient(circle at 32% 32%, #FFFDF5, #FDE68A 75%, #F59E0B 100%);
+  box-shadow: 0 0 14px rgba(253, 224, 71, 0.85);
+}
+:root[data-theme="dark"] .sky-toggle .mini-sun {
+  opacity: 0;
+  transform: translateY(10px) scale(0.5);
+}
+:root[data-theme="dark"] .sky-toggle .clouds {
+  opacity: 0.16;
+  transform: translateY(6px);
+}
+:root[data-theme="dark"] .sky-toggle .stars {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .sky-toggle .orb {
+    transform: translateX(42px);
+    background: radial-gradient(circle at 32% 32%, #FFFDF5, #FDE68A 75%, #F59E0B 100%);
+    box-shadow: 0 0 14px rgba(253, 224, 71, 0.85);
+  }
+  :root:not([data-theme="light"]) .sky-toggle .mini-sun {
+    opacity: 0;
+    transform: translateY(10px) scale(0.5);
+  }
+  :root:not([data-theme="light"]) .sky-toggle .clouds {
+    opacity: 0.16;
+    transform: translateY(6px);
+  }
+  :root:not([data-theme="light"]) .sky-toggle .stars {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   GROWING / GLOWING ANIMATED BUTTONS (+ Compact 34px Header Variant)
+   ========================================================================== */
+.glow-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 13px;
+  background: rgba(16, 30, 62, 0.88);
+  border: 1px solid rgba(96, 165, 250, 0.30);
+  box-shadow: 0 8px 20px -4px rgba(15, 39, 71, 0.28);
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease;
+  text-decoration: none;
+  isolation: isolate;
+}
+.glow-btn::before {
+  content: "";
+  position: absolute;
+  inset: -60%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 65deg,
+    #00F2FE 85deg 130deg,
+    transparent 150deg 245deg,
+    #FF2A85 265deg 315deg,
+    transparent 335deg 360deg
+  );
+  animation: spinGlow 3.4s linear infinite;
+  z-index: -2;
+}
+.glow-btn::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 11px;
+  background: linear-gradient(165deg, #16284C 0%, #0F1D3A 100%);
+  z-index: -1;
+}
+.glow-btn-inner {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 9px;
+  background: linear-gradient(180deg, rgba(30, 54, 100, 0.9) 0%, rgba(17, 32, 64, 0.95) 100%);
+  border: 1px solid rgba(148, 197, 255, 0.24);
+  color: #F8FAFC;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.22), 0 0 12px rgba(0, 242, 254, 0.14);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease, border-color 0.26s ease;
+  white-space: nowrap;
+}
+/* Header buttons: exact same height (34px) as Night Mode button */
+.glow-btn.header-btn {
+  height: 34px;
+  padding: 3px;
+  border-radius: 11px;
+}
+.glow-btn.header-btn::after {
+  inset: 1.5px;
+  border-radius: 9.5px;
+}
+.glow-btn.header-btn .glow-btn-inner {
+  height: 100%;
+  padding: 0 13px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  gap: 6px;
+}
+
+.glow-btn.primary .glow-btn-inner {
+  background: linear-gradient(125deg, #1D4ED8 0%, #0E7490 55%, #be185d 100%);
+  border-color: rgba(125, 211, 252, 0.45);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 0 16px rgba(0, 242, 254, 0.28);
+}
+.glow-btn.video-accent .glow-btn-inner {
+  background: linear-gradient(125deg, #9D174D 0%, #2563EB 100%);
+  border-color: rgba(244, 114, 182, 0.5);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 0 16px rgba(255, 42, 133, 0.32);
+}
+.glow-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 12px 26px -6px rgba(0, 242, 254, 0.38), 0 8px 20px -6px rgba(255, 42, 133, 0.38);
+}
+.glow-btn:hover .glow-btn-inner {
+  border-color: rgba(0, 242, 254, 0.65);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.4), 0 0 18px rgba(255, 42, 133, 0.4);
+}
+.glow-btn .btn-icon {
+  color: #FF4D9D;
+  filter: drop-shadow(0 0 6px rgba(255, 42, 133, 0.7));
+}
+.glow-btn.primary .btn-icon {
+  color: #7DD3FC;
+  filter: drop-shadow(0 0 6px rgba(0, 242, 254, 0.8));
+}
+@keyframes spinGlow {
+  to { transform: rotate(360deg); }
+}
+
+.icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--box-border);
+  background: var(--card);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: var(--ink);
+}
+.menu-btn { display: none; }
+
+/* ==========================================================================
+   3D GLASSMORPHISM SECTION BOXES (.sec-box)
+   ========================================================================== */
+.sec-wrap {
+  padding: 20px 0;
+}
+.sec-box {
+  position: relative;
+  background: var(--box-bg);
+  border: 1.5px solid var(--box-border);
+  border-radius: 28px;
+  padding: 44px 40px;
+  box-shadow: var(--box-glow);
+  transform: perspective(1400px) translateZ(0) scale(1);
+  transform-style: preserve-3d;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.38s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.38s ease;
+  overflow: hidden;
+}
+/* Glassmorphism top specular shine bar + mouse spotlight */
+.sec-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.92), transparent);
+  pointer-events: none;
+}
+.sec-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    650px circle at var(--mx, 50%) var(--my, 20%),
+    rgba(255, 255, 255, 0.22),
+    rgba(56, 189, 248, 0.12) 40%,
+    transparent 70%
+  );
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+.sec-box:hover {
+  transform: perspective(1400px) translateY(-6px) scale(1.013) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  box-shadow: var(--box-hover-glow);
+  border-color: rgba(255, 255, 255, 0.95);
+}
+:root[data-theme="dark"] .sec-box:hover {
+  border-color: rgba(125, 211, 252, 0.65);
+}
+.sec-box:hover::before {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   HERO SECTION (Single-line CTAs + Full-width White Glass Meta Box)
+   ========================================================================== */
+.hero-box {
+  padding: 48px 42px 42px;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.78fr);
+  gap: 36px;
+  align-items: center;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--green) 14%, rgba(255,255,255,0.5));
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid color-mix(in srgb, var(--green) 32%, rgba(255,255,255,0.7));
+}
+.pill i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.5);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  70% { box-shadow: 0 0 0 8px rgba(22, 163, 74, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+}
+h1 {
+  font-size: clamp(42px, 5.8vw, 70px);
+  line-height: 1.03;
+  letter-spacing: -0.5px;
+  margin: 18px 0 12px;
+  color: var(--navy);
+}
+.role {
+  font-size: clamp(18px, 2.1vw, 22px);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+.lead {
+  color: var(--muted);
+  font-size: 16.5px;
+  max-width: 610px;
+  margin-bottom: 24px;
+}
+.cta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+/* Keep all 4 hero buttons on one single horizontal line on desktop/laptop */
+#hero-ctas {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: clamp(8px, 1vw, 12px);
+}
+#hero-ctas .glow-btn-inner {
+  padding: 7px clamp(10px, 1.1vw, 15px);
+  font-size: clamp(12px, 1.05vw, 13.5px);
+}
+/* Mail, Location, TechnoNext Limited on the exact same line with white glass background extending to the very end */
+.meta {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(8px, 1.1vw, 15px);
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: clamp(12px, 1.08vw, 13.5px);
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 13px;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  box-shadow: var(--shadow);
+  width: max-content;
+}
+.meta span {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  white-space: nowrap;
+}
+.meta .sep {
+  color: var(--blue);
+  opacity: 0.55;
+}
+.photo-box {
+  position: relative;
+  justify-self: center;
+  width: min(320px, 75vw);
+  aspect-ratio: 1;
+  transition: transform 0.35s ease;
+}
+.hero-box:hover .photo-box {
+  transform: translateZ(18px) scale(1.03);
+}
+.photo-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  padding: 6px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.95), #00F2FE, #2563EB, #FF2A85);
+  box-shadow: 0 18px 44px rgba(37, 99, 235, 0.30), inset 0 2px 4px rgba(255, 255, 255, 0.8);
+}
+.photo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--bg2);
+  border: 4px solid rgba(255, 255, 255, 0.85);
+}
+.initials {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 92px;
+  color: var(--blue);
+  background: var(--bg2);
+  border: 4px solid rgba(255, 255, 255, 0.85);
+}
+
+/* Stats strip inside Hero Box */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 38px;
+}
+.stat {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+.stat:hover {
+  transform: translateY(-4px) scale(1.03);
+  border-color: var(--cyan);
+}
+.stat b {
+  display: block;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: var(--blue);
+}
+.stat span { color: var(--muted); font-size: 14px; }
+
+/* Section typography */
+.eyebrow {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12.5px;
+  color: var(--blue);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+h2 {
+  font-size: clamp(30px, 3.8vw, 42px);
+  line-height: 1.12;
+  margin-bottom: 12px;
+  color: var(--navy);
+}
+.sub {
+  color: var(--muted);
+  max-width: 660px;
+  margin-bottom: 30px;
+}
+
+/* About */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 36px;
+}
+.about-grid p { color: var(--muted); margin-bottom: 14px; }
+.about-grid p b { color: var(--ink); }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag {
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.tag:hover {
+  transform: translateY(-2px);
+  border-color: var(--cyan);
+}
+.focus { display: grid; gap: 12px; }
+.focus div {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.focus div:hover {
+  transform: translateY(-3px) scale(1.015);
+  border-color: var(--cyan);
+}
+.focus h4 { font-size: 15px; margin-bottom: 4px; font-weight: 700; }
+.focus p { margin: 0 !important; font-size: 14px; }
+
+/* Skills */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.sk {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+.sk:hover {
+  transform: translateY(-5px) scale(1.02);
+  border-color: var(--cyan);
+}
+.sk h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.sk .tags .tag { background: var(--card-alt); }
+
+/* Experience */
+.timeline {
+  position: relative;
+  padding-left: 28px;
+}
+.timeline:before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--blue), var(--cyan));
+}
+.job {
+  position: relative;
+  margin-bottom: 24px;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 22px 24px;
+  box-shadow: var(--shadow);
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+.job:last-child { margin-bottom: 0; }
+.job:hover {
+  transform: translateY(-4px) scale(1.01);
+  border-color: var(--cyan);
+}
+.job:before {
+  content: "";
+  position: absolute;
+  left: -28px;
+  top: 24px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--card);
+  border: 3px solid var(--blue);
+}
+.job.now:before { background: var(--blue); box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.22); }
+.job-h {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.job h3 { font-size: 20px; font-weight: 700; }
+.co { color: var(--blue); font-weight: 600; font-size: 15px; }
+.date {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12.5px;
+  color: var(--muted);
+  background: var(--card-alt);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.job ul { margin: 10px 0 0 18px; color: var(--muted); list-style: disc; }
+.job li { margin-bottom: 6px; }
+.job li b { color: var(--ink); }
+.ladder { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.rung {
+  font-size: 12.5px;
+  background: var(--card-alt);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 7px 11px;
+}
+.rung b { display: block; font-size: 13px; color: var(--ink); }
+.rung span { color: var(--muted); }
+
+/* Case Studies & Uploaded Dashboard Images */
+.case {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.case:last-child { margin-bottom: 0; }
+.case:hover {
+  transform: translateY(-5px) scale(1.01);
+  border-color: var(--cyan);
+}
+.case.rev > :first-child { order: 2; }
+.shot {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1.5px solid var(--line);
+  cursor: zoom-in;
+  position: relative;
+  background: var(--card-alt);
+  box-shadow: 0 12px 28px rgba(15, 39, 71, 0.14);
+}
+.shot img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.shot:hover img { transform: scale(1.04); }
+.shot .zoom {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  background: rgba(11, 30, 59, 0.82);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+.cat {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  color: var(--cyan);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.case h3 { font-size: 23px; font-weight: 700; margin-bottom: 10px; line-height: 1.25; }
+.case dl { display: grid; gap: 10px; margin: 14px 0 16px; }
+.case dt {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--muted);
+}
+.case dd { font-size: 15px; }
+.impact { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.impact span {
+  background: color-mix(in srgb, var(--green) 14%, rgba(255,255,255,0.4));
+  color: var(--green);
+  border: 1px solid color-mix(in srgb, var(--green) 28%, rgba(255,255,255,0.6));
+  border-radius: 9px;
+  padding: 6px 11px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.demo-note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+/* Chat mockup */
+.chat {
+  background: #10203B;
+  border: 1.5px solid rgba(147, 197, 253, 0.32);
+  border-radius: 16px;
+  padding: 16px;
+  font-size: 13.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 330px;
+}
+.chat .hd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-weight: 600;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(148, 197, 255, 0.18);
+}
+.chat .hd i {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--grad);
+  display: grid;
+  place-items: center;
+  font-style: normal;
+}
+.chat .hd small { display: block; color: #93C5FD; font-weight: 400; font-size: 11.5px; }
+.msg { max-width: 86%; padding: 9px 12px; border-radius: 12px; line-height: 1.45; }
+.me { align-self: flex-end; background: #2563EB; color: #fff; border-bottom-right-radius: 4px; }
+.bot { align-self: flex-start; background: #1B3159; color: #E1E9F0; border-bottom-left-radius: 4px; }
+.bot code { font-family: "JetBrains Mono", monospace; font-size: 12px; color: #7DD3FC; }
+.bot table { border-collapse: collapse; margin-top: 6px; font-size: 12.5px; }
+.bot td { padding: 2px 12px 2px 0; }
+.bot td:last-child { text-align: right; color: #86EFAC; font-weight: 600; }
+
+/* Pipeline diagram */
+.pipe {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--card-alt);
+  border: 1.5px solid var(--line);
+  border-radius: 16px;
+  padding: 22px;
+  justify-content: center;
+}
+.node {
+  flex: 1;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 6px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+.node small { display: block; font-weight: 500; color: var(--muted); font-size: 11.5px; }
+.arrow { color: var(--blue); font-weight: 700; }
+
+/* Process */
+.process {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  counter-reset: s;
+}
+.step {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  position: relative;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.step:hover {
+  transform: translateY(-4px) scale(1.02);
+  border-color: var(--cyan);
+}
+.step:before {
+  counter-increment: s;
+  content: "0" counter(s);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  color: var(--blue);
+  font-weight: 600;
+}
+.step h4 { font-size: 17px; font-weight: 700; margin: 6px 0; }
+.step p { color: var(--muted); font-size: 14px; }
+
+/* ==========================================================================
+   CASUAL PHOTOS SECTION (3 Compact Cards with "Click to view full photo" Hover)
+   ========================================================================== */
+.casual-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.casual-card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  box-shadow: var(--shadow);
+  cursor: zoom-in;
+  aspect-ratio: 4 / 3;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.32s ease, box-shadow 0.32s ease;
+}
+.casual-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.casual-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  border-color: var(--cyan);
+  box-shadow: 0 20px 42px -10px rgba(37, 99, 235, 0.28);
+}
+.casual-card:hover img {
+  transform: scale(1.07);
+}
+.casual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 30, 59, 0.12) 0%, rgba(11, 30, 59, 0.76) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+.casual-card:hover .casual-overlay,
+.casual-card:focus-visible .casual-overlay {
+  opacity: 1;
+}
+.casual-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32);
+  transform: translateY(8px);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.casual-card:hover .casual-pill {
+  transform: translateY(0);
+}
+
+/* Education */
+.edu {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.ed {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.ed:hover {
+  transform: translateY(-3px);
+  border-color: var(--cyan);
+}
+.ed h4 { font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+.ed p { color: var(--muted); font-size: 14px; }
+.cert {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.cert:last-child { border: 0; }
+.cert span { color: var(--muted); white-space: nowrap; }
+
+/* References */
+.refs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.ref-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.ref-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  border-color: var(--cyan);
+  box-shadow: 0 18px 36px -8px rgba(37, 99, 235, 0.24);
+}
+.ref-avatar-wrap {
+  position: relative;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, #00F2FE, #2563EB, #FF2A85);
+  flex-shrink: 0;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.24);
+}
+.ref-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--card-alt);
+  border: 2px solid rgba(255, 255, 255, 0.85);
+}
+.ref-initials {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--blue);
+  background: var(--card-alt);
+}
+.ref-body { min-width: 0; flex: 1; }
+.ref-body h4 {
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+}
+.ref-role {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--blue);
+  margin-top: 2px;
+}
+.ref-org {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.ref-links {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.ref-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+  font-weight: 500;
+  word-break: break-all;
+}
+.ref-links a:hover { color: var(--blue); }
+
+/* Contact */
+.contact-box {
+  background: linear-gradient(135deg, rgba(18, 43, 87, 0.88) 0%, rgba(26, 58, 115, 0.84) 50%, rgba(14, 75, 104, 0.88) 100%);
+  color: #fff;
+  text-align: center;
+}
+.contact-box h2 { color: #fff; }
+.contact-box p { color: #D2E2FA; max-width: 580px; margin: 0 auto 26px; }
+.contact-box .cta { justify-content: center; position: relative; margin-bottom: 0; }
+
+footer {
+  padding: 32px 0 40px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+/* Lightbox */
+.lb {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 24, 52, 0.88);
+  backdrop-filter: blur(10px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 20px;
+  cursor: zoom-out;
+}
+.lb.open { display: flex; }
+.lb img {
+  max-height: 92vh;
+  max-width: 94vw;
+  border-radius: 14px;
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+}
+
+/* Video CV Preview, Play & Download Modal */
+.vmodal {
+  position: fixed;
+  inset: 0;
+  background: rgba(11, 23, 50, 0.84);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 110;
+  padding: 20px;
+}
+.vmodal.open { display: flex; }
+.vmodal-card {
+  width: 100%;
+  max-width: 820px;
+  background: var(--box-bg);
+  backdrop-filter: blur(16px);
+  border: 1.5px solid var(--box-border);
+  border-radius: 24px;
+  box-shadow: 0 30px 80px rgba(7, 16, 38, 0.65);
+  overflow: hidden;
+  animation: modalIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.95) translateY(12px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.vmodal-hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--line);
+}
+.vmodal-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #102144 0%, #193366 55%, #0E415C 100%);
+  overflow: hidden;
+}
+.vmodal-stage video,
+.vmodal-stage iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+.vmodal-ft {
+  padding: 16px 24px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Reveal */
+.rv {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.rv.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rv { opacity: 1; transform: none; }
+  .pill i, .glow-btn::before, .nav-glass-btn::before { animation: none !important; }
+  .sec-box, .sec-box:hover { transform: none !important; }
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .hero-grid, .about-grid, .case { grid-template-columns: minmax(0, 1fr); }
+  .case.rev > :first-child { order: 0; }
+  .photo-box { order: -1; width: min(250px, 68vw); }
+  .stats, .process, .refs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skills, .casual-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sec-box, .hero-box { padding: 32px 24px; }
+  .meta { flex-wrap: wrap; white-space: normal; }
+}
+@media (max-width: 680px) {
+  .links { display: none; }
+  .menu-btn { display: grid; }
+  .links.open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: absolute;
+    top: 72px;
+    left: 16px;
+    right: 16px;
+    background: var(--bg);
+    padding: 14px;
+    border-radius: 18px;
+    border: 1.5px solid var(--box-border);
+    box-shadow: var(--box-glow);
+  }
+  .pipe { flex-direction: column; }
+  .arrow { transform: rotate(90deg); }
+  .node { width: 100%; }
+  .edu, .refs-grid, .stats, .process, .skills, .casual-grid { grid-template-columns: minmax(0, 1fr); }
+  .case { padding: 18px; }
+  .sec-box, .hero-box { padding: 24px 16px; border-radius: 22px; }
+  .nav-r { gap: 6px; }
+  .nav-r .hide-sm { display: none; }
+  .stat b { font-size: 28px; }
+  #hero-ctas { flex-wrap: wrap; }
+  .cta .glow-btn { width: 100%; }
+  .cta .glow-btn .glow-btn-inner { width: 100%; }
+  .meta { width: 100%; flex-wrap: wrap; white-space: normal; }
+  .ref-card { flex-direction: column; text-align: center; }
+  .ref-links a { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-shell">
+    <div class="nav">
+      <a href="#top" class="logo">Enamul Kabir<span>.</span></a>
+
+      <!-- Heading navigation: ONLY About, Skills, Contact -->
+      <nav class="links" id="links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-glass-btn">About</a>
+        <a href="#skills" class="nav-glass-btn">Skills</a>
+        <a href="#contact" class="nav-glass-btn">Contact</a>
+      </nav>
+
+      <div class="nav-r">
+        <!-- Video CV button in header (same 34px height as Night mode toggle) -->
+        <button type="button" class="glow-btn header-btn video-accent open-video-cv" aria-label="Open Video CV Preview">
+          <span class="glow-btn-inner"><span class="btn-icon">▶</span> Video CV</span>
+        </button>
+
+        <!-- Download CV button in header (same 34px height as Night mode toggle) -->
+        <a class="glow-btn header-btn primary hide-sm" href="Enamul_Kabir_CV.pdf" target="_blank" rel="noopener">
+          <span class="glow-btn-inner"><span class="btn-icon">⬇</span> Download CV</span>
+        </a>
+
+        <!-- Day / Night Sky Toggle Button LAST in header, with subtle "Night" watermark -->
+        <button class="sky-toggle" id="theme" type="button" aria-label="Toggle night mode" title="Toggle Night Mode">
+          <span class="wm-label" id="theme-wm">Night</span>
+          <span class="orb"></span>
+          <span class="mini-sun"></span>
+          <span class="clouds"></span>
+          <span class="stars"><i></i><i></i><i></i><i></i></span>
+        </button>
+
+        <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. HERO SECTION (Inside 3D Glassmorphism Zoom Box) -->
+  <div class="sec-wrap" style="padding-top: 24px;">
+    <div class="wrap">
+      <div class="sec-box hero-box">
+        <div class="hero-grid">
+          <div>
+            <span class="pill"><i></i>Open to Data Analyst / BI roles</span>
+            <h1 class="serif">Enamul <span class="grad-text">Kabir</span></h1>
+            <p class="role">Data Analyst · Fintech, Payments &amp; Business Intelligence</p>
+            <p class="lead">I turn millions of payment transactions into dashboards, automation and decisions. 6+ years across fintech and e-commerce, from writing the SQL to deploying the BI stack and putting the answer in a manager's hands.</p>
+
+            <!-- Hero CTAs: View Case Studies removed as requested -->
+            <div class="cta" id="hero-ctas">
+              <button type="button" class="glow-btn video-accent open-video-cv">
+                <span class="glow-btn-inner"><span class="btn-icon">▶</span> Video CV</span>
+              </button>
+              <a class="glow-btn primary" href="Enamul_Kabir_CV.pdf" target="_blank" rel="noopener">
+                <span class="glow-btn-inner"><span class="btn-icon">⬇</span> Download CV</span>
+              </a>
+              <a class="glow-btn" href="https://github.com/enamulkabir808" target="_blank" rel="noopener">
+                <span class="glow-btn-inner"><span class="btn-icon">⌘</span> GitHub</span>
+              </a>
+              <a class="glow-btn" href="https://www.linkedin.com/in/enamul-kabir-jsr" target="_blank" rel="noopener">
+                <span class="glow-btn-inner"><span class="btn-icon">in</span> LinkedIn</span>
+              </a>
+            </div>
+
+            <!-- Mail, Location, TechnoNext Limited on the exact same single line -->
+            <div class="meta" id="hero-meta">
+              <span>✉ <a href="mailto:enamulkabir.jsr@gmail.com">enamulkabir.jsr@gmail.com</a></span>
+              <span class="sep" aria-hidden="true">|</span>
+              <span>📍 Dhaka, Bangladesh</span>
+              <span class="sep" aria-hidden="true">|</span>
+              <span>💼 TechnoNext Limited</span>
+            </div>
+          </div>
+
+          <!-- Clean profile picture without floating overlay badges -->
+          <div class="photo-box">
+            <div class="photo-ring">
+              <img class="photo" src="photo.jpg" alt="Enamul Kabir" fetchpriority="high" decoding="async"
+                   onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/photo_56a1b86d.jpg';}else{this.outerHTML='<div class=&quot;initials serif&quot;>EK</div>';}">
+            </div>
+          </div>
+        </div>
+
+        <div class="stats rv">
+          <div class="stat"><b data-to="90" data-suf="%">90%</b><span>of department reporting automated</span></div>
+          <div class="stat"><b data-to="25" data-suf="%">25%</b><span>fewer failed transactions</span></div>
+          <div class="stat"><b data-to="100" data-suf="%">100%</b><span>reconciliation accuracy maintained</span></div>
+          <div class="stat"><b data-to="250" data-suf="%">250%</b><span>new-user growth led at Chaldal</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. ABOUT SECTION -->
+  <section id="about" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box about-grid rv">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 class="serif">Data analyst with a growth operator's instincts</h2>
+          <p>I started in <b>telesales at Chaldal</b>, moved into data analysis, and became <b>Growth Lead</b> within three years. Seeing how numbers drive revenue from the front line still shapes how I work: every dashboard has to answer a business question, not just display data.</p>
+          <p>At <b>Sheba Platform</b> I analyzed <b>8M+ monthly transactions</b> to find failure patterns and reconciliation gaps. Today at <b>TechnoNext Limited (US-Bangla Group)</b> I build the merchant, finance and executive dashboards that teams use every day, and I own the full stack behind them: Docker, the database connections and a custom Apache Superset UI.</p>
+          <div class="tags" style="margin-top:18px">
+            <span class="tag">Payments &amp; Settlement</span>
+            <span class="tag">Reconciliation</span>
+            <span class="tag">Self-service BI</span>
+            <span class="tag">Reporting Automation</span>
+            <span class="tag">Growth Analytics</span>
+            <span class="tag">AI-assisted Reporting</span>
+          </div>
+        </div>
+        <div class="focus">
+          <div><h4>🎯 What I'm best at</h4><p>Taking a vague business question, finding it in messy transaction data, and shipping a dashboard people actually open.</p></div>
+          <div><h4>🛠 How deep I go</h4><p>SQL → Python ETL → Docker → Superset UI. I don't stop at the query; I deploy and maintain the tool.</p></div>
+          <div><h4>📈 Why it matters</h4><p>Faster decisions, fewer manual reports, and merchants who can serve themselves instead of emailing the data team.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS SECTION -->
+  <section id="skills" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box rv">
+        <p class="eyebrow">Skills</p>
+        <h2 class="serif">Toolkit</h2>
+        <p class="sub">The stack I use day to day, from raw data to the final decision.</p>
+        <div class="skills">
+          <div class="sk"><h4>🗄 Data &amp; SQL</h4><div class="tags"><span class="tag">MySQL</span><span class="tag">MS SQL Server</span><span class="tag">CTEs</span><span class="tag">Window functions</span><span class="tag">Query optimization</span><span class="tag">Data modeling</span><span class="tag">Data validation</span></div></div>
+          <div class="sk"><h4>📊 Business Intelligence</h4><div class="tags"><span class="tag">Apache Superset</span><span class="tag">Power BI</span><span class="tag">Metabase</span><span class="tag">Advanced Excel</span><span class="tag">Google Sheets</span><span class="tag">KPI design</span></div></div>
+          <div class="sk"><h4>🐍 Engineering &amp; Automation</h4><div class="tags"><span class="tag">Python (Pandas, NumPy)</span><span class="tag">ETL</span><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">Telegram Bot API</span><span class="tag">HTML/CSS</span></div></div>
+          <div class="sk"><h4>💳 Fintech domain</h4><div class="tags"><span class="tag">Payments</span><span class="tag">Settlement</span><span class="tag">Reconciliation</span><span class="tag">MDR / TDR</span><span class="tag">Chargebacks</span><span class="tag">Root-cause analysis</span></div></div>
+          <div class="sk"><h4>📈 Growth analytics</h4><div class="tags"><span class="tag">Funnel analysis</span><span class="tag">Cohorts</span><span class="tag">CAC / ROI</span><span class="tag">Google Ads</span><span class="tag">Campaign KPIs</span></div></div>
+          <div class="sk"><h4>🤖 AI</h4><div class="tags"><span class="tag">Text-to-SQL agents</span><span class="tag">Prompt engineering</span><span class="tag">AI-assisted development</span><span class="tag">Forecasting</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EXPERIENCE SECTION -->
+  <section id="experience" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box rv">
+        <p class="eyebrow">Experience</p>
+        <h2 class="serif">Professional journey</h2>
+        <p class="sub">From the front line of e-commerce growth to the data behind digital payments.</p>
+        <div class="timeline">
+          <div class="job now">
+            <div class="job-h"><div><h3>Data Analyst</h3><div class="co">TechnoNext Limited · A concern of US-Bangla Group</div></div><span class="date">Jul 2026 – Present</span></div>
+            <ul>
+              <li>Built the <b>Merchant Dashboard and Merchant Profile</b> in Apache Superset, <b>cutting developer effort by 30%</b>.</li>
+              <li>Designed the <b>Finance &amp; Accounts Dashboard</b>, <b>automating 50%</b> of financial reporting and reconciliation.</li>
+              <li>Created the <b>Executive Operations Dashboard</b> for system health monitoring, <b>reducing operations follow-up by 70%</b>.</li>
+              <li>Deployed Superset on Docker with MySQL connections and a custom UI built with JSON metadata, HTML and CSS.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <div class="job-h"><div><h3>Executive Analyst</h3><div class="co">Sheba Platform Ltd.</div></div><span class="date">Mar 2024 – Jun 2026</span></div>
+            <ul>
+              <li>Analyzed <b>8M+ monthly transactions</b> for failure patterns and revenue leakage, <b>reducing failed transactions by 25%</b>.</li>
+              <li>Maintained <b>100% reconciliation accuracy</b> across transaction validation and monitoring.</li>
+              <li><b>Automated 90%</b> of department reporting (Superset, Metabase, Power BI), <b>cutting manual effort by 80%</b>.</li>
+              <li>Contributed to a <b>20% increase in Monthly Active Users</b> with the SGP team.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <div class="job-h"><div><h3>Growth Manager</h3><div class="co">Chaldal Limited</div></div><span class="date">Jun 2020 – Mar 2024</span></div>
+            <ul>
+              <li>Drove <b>250% new-user growth</b> and <b>375% revenue growth</b> using funnel, cohort and ROI analysis.</li>
+              <li>Led expansion into <b>5 cities</b>, acquiring <b>90,000+ users</b> while <b>cutting customer acquisition cost by 25%</b>.</li>
+              <li>Led a <b>10-member growth team</b>, recognized as top-performing company-wide.</li>
+            </ul>
+            <div class="ladder">
+              <div class="rung"><b>Growth Manager</b><span>Feb – Mar 2024</span></div>
+              <div class="rung"><b>Growth Lead</b><span>Apr 2022 – Feb 2024</span></div>
+              <div class="rung"><b>Junior Data Analyst</b><span>Jun 2021 – Mar 2022</span></div>
+              <div class="rung"><b>Telesales Associate</b><span>Jun 2020 – Jun 2021</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CASE STUDIES SECTION (With Uploaded Dashboard Images) -->
+  <section id="work" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box rv">
+        <p class="eyebrow">Selected work</p>
+        <h2 class="serif">Case studies</h2>
+        <p class="sub">Real projects, shown with <b>demo data</b> so no company or customer information is exposed. Click any screenshot to enlarge it.</p>
+
+        <article class="case">
+          <div class="shot" data-full="assets/finance-dashboard.png">
+            <img src="assets/finance-dashboard.png" alt="Finance and Accounts dashboard (demo data)" loading="lazy" decoding="async"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/finance-dashboard_ee017a68.png';this.parentElement.dataset.full=this.src;}">
+            <span class="zoom">⤢ Click to enlarge</span>
+          </div>
+          <div>
+            <p class="cat">// Apache Superset · MySQL · Finance</p>
+            <h3>Finance &amp; Accounts Dashboard</h3>
+            <dl>
+              <dt>Problem</dt><dd>Finance reconciled payables, MDR/TDR and settlements across banks by hand in spreadsheets, every day.</dd>
+              <dt>What I built</dt><dd>One dashboard for payable vs settleable amounts, bank and aging pivots, monthly trends, top merchants, and a dispute &amp; chargeback tracker with Low / Medium / Critical urgency and SLA dates.</dd>
+            </dl>
+            <div class="impact"><span>50% of finance reporting automated</span><span>Daily reconciliation in one view</span></div>
+            <div class="tags"><span class="tag">SQL</span><span class="tag">Superset</span><span class="tag">Custom CSS</span><span class="tag">Reconciliation</span></div>
+          </div>
+        </article>
+
+        <article class="case rev">
+          <div class="shot" data-full="assets/merchant-dashboard.png">
+            <img src="assets/merchant-dashboard.png" alt="Merchant dashboard (demo data)" loading="lazy" decoding="async"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/merchant-dashboard_8705c353.png';this.parentElement.dataset.full=this.src;}">
+            <span class="zoom">⤢ Click to enlarge</span>
+          </div>
+          <div>
+            <p class="cat">// Apache Superset · Row-level security</p>
+            <h3>Self-service Merchant Dashboard</h3>
+            <dl>
+              <dt>Problem</dt><dd>Merchants kept asking for transaction, hold and settlement reports, and developers had to pull each one.</dd>
+              <dt>What I built</dt><dd>A merchant dashboard and profile covering transactions, refunds, chargebacks, holds and settleable balance. Row-level security means each merchant sees only their own data.</dd>
+            </dl>
+            <div class="impact"><span>30% less developer effort</span><span>Self-service for every merchant</span></div>
+            <div class="tags"><span class="tag">Superset RLS</span><span class="tag">MySQL</span><span class="tag">JSON metadata</span><span class="tag">UX/UI</span></div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="shot" data-full="assets/executive-dashboard.png">
+            <img src="assets/executive-dashboard.png" alt="Executive operations dashboard (demo data)" loading="lazy" decoding="async"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/executive-dashboard_6a30b550.png';this.parentElement.dataset.full=this.src;}">
+            <span class="zoom">⤢ Click to enlarge</span>
+          </div>
+          <div>
+            <p class="cat">// Apache Superset · SQL · Operations</p>
+            <h3>Executive Operations Dashboard</h3>
+            <dl>
+              <dt>Problem</dt><dd>Leadership had no single view of business health. Success rate, revenue, settlement backlog, reconciliation gaps and fraud were each tracked by a different team.</dd>
+              <dt>What I built</dt><dd>One executive view with transaction KPIs, merchant growth and churn, settlement and reconciliation monitoring, the revenue mix, and risk gauges for chargeback recovery and fraud ratio.</dd>
+            </dl>
+            <div class="impact"><span>70% less operations follow-up</span><span>Business health in one screen</span></div>
+            <div class="tags"><span class="tag">SQL</span><span class="tag">Superset</span><span class="tag">KPI design</span><span class="tag">Risk monitoring</span></div>
+          </div>
+        </article>
+
+        <article class="case rev">
+          <div class="chat" aria-label="Telegram AI reporting agent demo conversation">
+            <div class="hd"><i>🤖</i><div>Report Assistant<small>bot · demo data</small></div></div>
+            <div class="msg me">ajker total transaction koto?</div>
+            <div class="msg bot">Today's summary so far:<table><tr><td>Transactions</td><td>4,812</td></tr><tr><td>Amount</td><td>৳24.8M</td></tr><tr><td>Success rate</td><td>97.6%</td></tr></table></div>
+            <div class="msg me">Top 3 merchants this week by amount</div>
+            <div class="msg bot">1. Demo Traders Ltd ৳3.1M<br>2. Sample Foods Ltd ৳2.4M<br>3. Alpha Retail ৳1.9M<br><code>SELECT merchant, SUM(amount) … GROUP BY 1 ORDER BY 2 DESC LIMIT 3</code></div>
+          </div>
+          <div>
+            <p class="cat">// Python · Telegram Bot API · LLM · SQL</p>
+            <h3>AI Reporting Agent in Telegram</h3>
+            <dl>
+              <dt>Problem</dt><dd>Managers waited hours for simple numbers because every question went through the data team.</dd>
+              <dt>What I built</dt><dd>A Telegram bot that understands questions in English and Banglish, turns them into SQL, runs them on the live database, and replies with the answer in seconds.</dd>
+            </dl>
+            <div class="impact"><span>Hours → seconds report turnaround</span><span>English + Banglish</span></div>
+            <div class="tags"><span class="tag">Python</span><span class="tag">LLM / Text-to-SQL</span><span class="tag">Telegram API</span><span class="tag">MySQL</span></div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div>
+            <div class="pipe">
+              <div class="node">📄 Excel<small>raw files</small></div><span class="arrow">→</span>
+              <div class="node">🐍 Python ETL<small>in Docker</small></div><span class="arrow">→</span>
+              <div class="node">🗄 MySQL<small>online DB</small></div><span class="arrow">→</span>
+              <div class="node">📊 Superset<small>dashboards</small></div>
+            </div>
+            <p class="demo-note" style="text-align:center">The same database also feeds the Telegram AI agent.</p>
+          </div>
+          <div>
+            <p class="cat">// Docker · Python · Apache Superset</p>
+            <h3>Self-hosted BI Pipeline</h3>
+            <dl>
+              <dt>Problem</dt><dd>Reports were built from scattered Excel files, so the numbers changed depending on who made them.</dd>
+              <dt>What I built</dt><dd>A containerized ETL pipeline that loads raw Excel into a structured SQL database, connected to a self-hosted Superset instance with a custom UI.</dd>
+            </dl>
+            <div class="impact"><span>One source of truth</span><span>Real-time, from anywhere</span></div>
+            <div class="tags"><span class="tag">Docker</span><span class="tag">Pandas</span><span class="tag">ETL</span><span class="tag">Superset</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. PROCESS / HOW I WORK SECTION -->
+  <section id="process" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box rv">
+        <p class="eyebrow">How I work</p>
+        <h2 class="serif">From question to decision</h2>
+        <p class="sub">The same four steps behind every dashboard and report I ship.</p>
+        <div class="process">
+          <div class="step"><h4>Ask</h4><p>Agree on the business question and the one KPI that answers it.</p></div>
+          <div class="step"><h4>Model</h4><p>Clean and validate the data in SQL, with checks that reconcile to the source.</p></div>
+          <div class="step"><h4>Visualize</h4><p>Design a dashboard that reads in 5 seconds, with the critical items in red.</p></div>
+          <div class="step"><h4>Automate</h4><p>Schedule it, alert on it, or make it answerable from Telegram, so it never becomes a manual task again.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CASUAL PHOTOS SECTION (3 Compact Previews + "Click to view full photo" Hover Lightbox) -->
+  <section id="casual-photos" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box rv">
+        <p class="eyebrow">Moments &amp; Portraits</p>
+        <h2 class="serif">Casual photos</h2>
+        <p class="sub">A glimpse at work and life outside the dashboards. Hover and click any photo to view the full picture.</p>
+
+        <div class="casual-grid">
+          <div class="casual-card shot" data-full="casual-1.jpeg" tabindex="0" role="button" aria-label="Click to view full photo 1">
+            <img src="casual-1.jpeg" alt="Enamul Kabir working on laptop" loading="lazy" decoding="async"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/Casual_photos_2a9a461c.jpeg';this.parentElement.dataset.full=this.src;}">
+            <div class="casual-overlay">
+              <span class="casual-pill">🔍 Click to view full photo</span>
+            </div>
+          </div>
+
+          <div class="casual-card shot" data-full="casual-2.jpeg" tabindex="0" role="button" aria-label="Click to view full photo 2">
+            <img src="casual-2.jpeg" alt="Enamul Kabir outdoor portrait" loading="lazy" decoding="async"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/Casual_2_329ddb3f.jpeg';this.parentElement.dataset.full=this.src;}">
+            <div class="casual-overlay">
+              <span class="casual-pill">🔍 Click to view full photo</span>
+            </div>
+          </div>
+
+          <div class="casual-card shot" data-full="casual-3.jpeg" tabindex="0" role="button" aria-label="Click to view full photo 3">
+            <img src="casual-3.jpeg" alt="Enamul Kabir travel portrait" loading="lazy" decoding="async"
+                 onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/Casual_3_e991846d.jpeg';this.parentElement.dataset.full=this.src;}">
+            <div class="casual-overlay">
+              <span class="casual-pill">🔍 Click to view full photo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. EDUCATION & CERTIFICATIONS SECTION -->
+  <section id="education" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box rv">
+        <p class="eyebrow">Education &amp; certifications</p>
+        <h2 class="serif">Learning</h2>
+        <div class="edu" style="margin-top:24px">
+          <div class="ed"><h4>B.Sc. in Computer Science &amp; Engineering</h4><p>The People's University of Bangladesh · 2023 – 2025</p></div>
+          <div class="ed"><h4>Diploma in Computer Engineering</h4><p>Muslim Aid Institute of Technology · 2016 – 2020 · CGPA 3.53 / 4.00</p></div>
+          <div class="ed" style="grid-column:1/-1">
+            <h4 style="margin-bottom:8px">Certifications</h4>
+            <div class="cert"><b>SQL (Advanced) <a href="https://www.hackerrank.com/certificates/061476198fa4" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">· Verify ↗</a></b><span>HackerRank · 2026</span></div>
+            <div class="cert"><b>Web Design &amp; Development</b><span>IT Expert BD · 2019</span></div>
+            <div class="cert"><b>Hardware &amp; Networking</b><span>Muslim Aid Institute of Technology · 2018</span></div>
+            <div class="cert"><b>Database Programming</b><span>Bangladesh Technical Education Board · 2017</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. REFERENCES SECTION -->
+  <section id="references" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box rv">
+        <p class="eyebrow">References</p>
+        <h2 class="serif">Professional references</h2>
+        <p class="sub">Leaders and executives I have worked closely with across product, finance, operations and growth.</p>
+
+        <div class="refs-grid">
+          <!-- Reference 1: Tanjim Mahmud Rakin -->
+          <article class="ref-card">
+            <div class="ref-avatar-wrap">
+              <img class="ref-avatar" src="Rakin.jpeg" alt="Tanjim Mahmud Rakin" loading="lazy" decoding="async"
+                   onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/Rakin_57955986.jpeg';}else{this.outerHTML='<div class=&quot;ref-initials&quot;>TR</div>';}">
+            </div>
+            <div class="ref-body">
+              <h4>Tanjim Mahmud Rakin</h4>
+              <p class="ref-role">Lead Product Manager</p>
+              <p class="ref-org">US-Bangla Group</p>
+              <div class="ref-links">
+                <a href="mailto:tanjim.rakin@paynext.com.bd">✉ tanjim.rakin@paynext.com.bd</a>
+                <a href="tel:+880179211930">📞 +880 1792-11930</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reference 2: Mohammad Omar Faruque -->
+          <article class="ref-card">
+            <div class="ref-avatar-wrap">
+              <img class="ref-avatar" src="omer_Farukh.jpeg" alt="Mohammad Omar Faruque" loading="lazy" decoding="async"
+                   onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/omer_Farukh_a0e3e06f.jpeg';}else{this.outerHTML='<div class=&quot;ref-initials&quot;>MF</div>';}">
+            </div>
+            <div class="ref-body">
+              <h4>Mohammad Omar Faruque</h4>
+              <p class="ref-role">Sr. Manager - Accounts &amp; Finance</p>
+              <p class="ref-org">TECHNONEXT LIMITED</p>
+              <div class="ref-links">
+                <a href="mailto:omar.faruque@paynext.com.bd">✉ omar.faruque@paynext.com.bd</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reference 3: Anisul Islam -->
+          <article class="ref-card">
+            <div class="ref-avatar-wrap">
+              <img class="ref-avatar" src="Anisul_islam.jpeg" alt="Anisul Islam" loading="lazy" decoding="async"
+                   onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/Anisul_islam_ff83fcbd.jpeg';}else{this.outerHTML='<div class=&quot;ref-initials&quot;>AI</div>';}">
+            </div>
+            <div class="ref-body">
+              <h4>Anisul Islam</h4>
+              <p class="ref-role">Executive Director</p>
+              <p class="ref-org">TECHNONEXT LIMITED</p>
+              <div class="ref-links">
+                <a href="tel:+8801711594659">📞 +880 1711-594659</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reference 4: Omer Sharif Ibney Hai -->
+          <article class="ref-card">
+            <div class="ref-avatar-wrap">
+              <img class="ref-avatar" src="omer_sharif.jpeg" alt="Omer Sharif Ibney Hai" loading="lazy" decoding="async"
+                   onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='/assets/aistudio/omer_sharif_ae65bbbf.jpeg';}else{this.outerHTML='<div class=&quot;ref-initials&quot;>OS</div>';}">
+            </div>
+            <div class="ref-body">
+              <h4>Omer Sharif Ibney Hai</h4>
+              <p class="ref-role">Global Growth Consultant</p>
+              <p class="ref-org">OnnoRokom Uddokta</p>
+              <div class="ref-links">
+                <a href="mailto:omersharif@gmail.com">✉ omersharif@gmail.com</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CONTACT SECTION -->
+  <section id="contact" class="sec-wrap">
+    <div class="wrap">
+      <div class="sec-box contact-box rv">
+        <p class="eyebrow" style="color:#7DD3FC">Contact</p>
+        <h2 class="serif">Let's turn your data into decisions</h2>
+        <p>Open to Data Analyst and Business Intelligence roles in fintech, banking and e-commerce, in Dhaka or remote. The quickest way to reach me is by email.</p>
+        <div class="cta">
+          <a class="glow-btn primary" href="mailto:enamulkabir.jsr@gmail.com">
+            <span class="glow-btn-inner"><span class="btn-icon">✉</span> Email me</span>
+          </a>
+          <button type="button" class="glow-btn video-accent open-video-cv">
+            <span class="glow-btn-inner"><span class="btn-icon">▶</span> Video CV</span>
+          </button>
+          <a class="glow-btn" href="https://github.com/enamulkabir808" target="_blank" rel="noopener">
+            <span class="glow-btn-inner"><span class="btn-icon">⌘</span> GitHub</span>
+          </a>
+          <a class="glow-btn" href="https://www.linkedin.com/in/enamul-kabir-jsr" target="_blank" rel="noopener">
+            <span class="glow-btn-inner"><span class="btn-icon">in</span> LinkedIn</span>
+          </a>
+          <a class="glow-btn" href="Enamul_Kabir_CV.pdf" target="_blank" rel="noopener">
+            <span class="glow-btn-inner"><span class="btn-icon">⬇</span> CV (PDF)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Enamul Kabir · Dashboards shown with demo data · Built with HTML &amp; CSS</footer>
+
+<!-- Image Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-label="Image preview"><img id="lightbox-img" alt="Enlarged view" decoding="async"></div>
+
+<!-- Video CV Preview, Player & Download Modal -->
+<div class="vmodal" id="video-cv-modal" role="dialog" aria-modal="true" aria-labelledby="video-cv-title">
+  <div class="vmodal-card">
+    <div class="vmodal-hd">
+      <div>
+        <p class="eyebrow" style="margin-bottom:2px">Video Resume · Preview &amp; Download</p>
+        <h3 id="video-cv-title" class="serif" style="font-size:22px">Enamul Kabir — Video CV</h3>
+      </div>
+      <button type="button" class="icon-btn" id="close-video-cv" aria-label="Close Video CV modal">✕</button>
+    </div>
+
+    <div class="vmodal-stage" id="video-cv-stage">
+      <!-- Populated dynamically: plays local video-cv.mp4, or Google Drive embed preview, or interactive Video CV Deck -->
+    </div>
+
+    <div class="vmodal-ft">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex:1;min-width:240px">
+        <input id="gdrive-input" type="url" placeholder="Paste Google Drive video link or video-cv.mp4 URL to preview..."
+               style="flex:1;min-width:180px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card-alt);color:var(--ink);font-size:13px">
+        <button type="button" id="apply-gdrive-btn" class="nav-glass-btn" style="padding:0 14px;height:34px">Load Video</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+        <a id="download-video-cv" class="glow-btn primary" href="video-cv.mp4" download="Enamul_Kabir_Video_CV.mp4" target="_blank" rel="noopener">
+          <span class="glow-btn-inner"><span class="btn-icon">⬇</span> Download Video CV</span>
+        </a>
+        <a class="glow-btn" href="Enamul_Kabir_CV.pdf" download target="_blank" rel="noopener">
+          <span class="glow-btn-inner"><span class="btn-icon">📄</span> PDF CV</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/**
+ * VIDEO CV CONFIGURATION:
+ * You can either:
+ * 1) Put "video-cv.mp4" in the same folder as index.html (works automatically on GitHub Pages), OR
+ * 2) Paste your Google Drive share link below in googleDriveUrl (e.g. "https://drive.google.com/file/d/YOUR_FILE_ID/view?usp=sharing")
+ */
+const VIDEO_CV_CONFIG = {
+  localFile: "video-cv.mp4",
+  googleDriveUrl: "" // Paste your Google Drive link here anytime!
+};
+
+// Theme toggle (Day / Night Sky Switch with "Night" watermark)
+const root = document.documentElement;
+try {
+  const t = localStorage.getItem('theme');
+  if (t) root.dataset.theme = t;
+} catch (e) {}
+
+document.getElementById('theme').onclick = () => {
+  const dark = root.dataset.theme
+    ? root.dataset.theme === 'dark'
+    : matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme = dark ? 'light' : 'dark';
+  try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+};
+
+// Mobile menu
+const links = document.getElementById('links');
+document.getElementById('menu').onclick = () => links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a => a.onclick = () => links.classList.remove('open'));
+
+// Active nav highlight & fixed header opacity fade on scroll
+const headerEl = document.querySelector('header');
+const navLinks = Array.from(links.querySelectorAll('a[href^="#"]'));
+const observedSections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const handleScrollState = () => {
+  if (headerEl) headerEl.classList.toggle('is-scrolled', window.scrollY > 24);
+  const y = window.scrollY + 180;
+  let currentId = '';
+  observedSections.forEach(sec => {
+    if (sec.offsetTop <= y) currentId = '#' + sec.id;
+  });
+  navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === currentId));
+};
+window.addEventListener('scroll', handleScrollState, { passive: true });
+handleScrollState();
+
+// 3D Interactive Section Box Tilt & Spotlight Effect
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!prefersReducedMotion) {
+  document.querySelectorAll('.sec-box').forEach(box => {
+    box.addEventListener('pointermove', e => {
+      const rect = box.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const px = (x / rect.width) - 0.5;
+      const py = (y / rect.height) - 0.5;
+      box.style.setProperty('--mx', `${x}px`);
+      box.style.setProperty('--my', `${y}px`);
+      box.style.setProperty('--rx', `${(-py * 2.2).toFixed(2)}deg`);
+      box.style.setProperty('--ry', `${(px * 2.6).toFixed(2)}deg`);
+    });
+    box.addEventListener('pointerleave', () => {
+      box.style.setProperty('--rx', '0deg');
+      box.style.setProperty('--ry', '0deg');
+    });
+  });
+}
+
+// Screenshot & Casual Photo Lightbox
+const lb = document.getElementById('lb');
+const lbImg = document.getElementById('lightbox-img');
+document.querySelectorAll('.shot').forEach(s => {
+  const openShot = () => {
+    const innerImg = s.querySelector('img');
+    lbImg.src = s.dataset.full || (innerImg ? innerImg.currentSrc || innerImg.src : '');
+    lb.classList.add('open');
+  };
+  s.onclick = openShot;
+  s.onkeydown = e => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openShot();
+    }
+  };
+});
+lb.onclick = () => lb.classList.remove('open');
+
+// Video CV Preview, Player & Download Modal Logic
+const vModal = document.getElementById('video-cv-modal');
+const vStage = document.getElementById('video-cv-stage');
+const vDownloadBtn = document.getElementById('download-video-cv');
+const gdriveInput = document.getElementById('gdrive-input');
+
+function extractGoogleDriveId(url) {
+  if (!url) return null;
+  const m1 = url.match(/\/file\/d\/([a-zA-Z0-9_-]+)/);
+  if (m1) return m1[1];
+  const m2 = url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
+  if (m2) return m2[1];
+  return null;
+}
+
+function renderInteractiveVideoFallback() {
+  vStage.innerHTML = `
+    <div style="width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:28px;color:#fff;position:relative">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+        <span style="padding:5px 12px;border-radius:999px;background:rgba(0,242,254,0.18);border:1px solid rgba(0,242,254,0.45);font-size:12px;font-weight:700;color:#7DD3FC">
+          ● VIDEO CV PREVIEW PLAYER
+        </span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#B4C6E4">SQL · Python · Apache Superset · BI</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:auto 0">
+        <img src="photo.jpg" alt="Enamul Kabir" style="width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid #38BDF8"
+             onerror="this.src='/assets/aistudio/photo_56a1b86d.jpg'">
+        <div style="max-width:520px">
+          <h4 class="serif" style="font-size:28px;line-height:1.15;margin-bottom:6px">Enamul Kabir — Data Analyst</h4>
+          <p style="font-size:14.5px;color:#D1E2FF;margin-bottom:10px">
+            6+ years across Fintech &amp; E-Commerce · 8M+ monthly transactions analyzed · 90% reporting automated · 100% reconciliation accuracy.
+          </p>
+          <p style="font-size:12.5px;color:#93C5FD">
+            Tip: Drop <code>video-cv.mp4</code> into your project folder or paste your Google Drive video link below to stream &amp; download directly!
+          </p>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div style="flex:1;height:6px;border-radius:999px;background:rgba(255,255,255,0.18);overflow:hidden">
+          <div style="width:65%;height:100%;background:linear-gradient(90deg,#00F2FE,#FF2A85)"></div>
+        </div>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#BAE6FD">HD Ready</span>
+      </div>
+    </div>
+  `;
+}
+
+function loadVideoSource(customUrl) {
+  let savedUrl = '';
+  try { savedUrl = localStorage.getItem('enamul_video_cv_url') || ''; } catch (e) {}
+  const activeUrl = (customUrl !== undefined ? customUrl : (VIDEO_CV_CONFIG.googleDriveUrl || savedUrl)).trim();
+
+  if (activeUrl) {
+    gdriveInput.value = activeUrl;
+    const driveId = extractGoogleDriveId(activeUrl);
+    if (driveId) {
+      const previewUrl = `https://drive.google.com/file/d/${driveId}/preview`;
+      const directDownloadUrl = `https://drive.google.com/uc?export=download&id=${driveId}`;
+      vStage.innerHTML = `<iframe src="${previewUrl}" allow="autoplay; fullscreen" allowfullscreen title="Enamul Kabir Video CV"></iframe>`;
+      vDownloadBtn.href = directDownloadUrl;
+      vDownloadBtn.removeAttribute('download');
+      return;
+    }
+    // Direct MP4 URL
+    vStage.innerHTML = `<video src="${activeUrl}" controls autoplay playsinline poster="photo.jpg"></video>`;
+    vDownloadBtn.href = activeUrl;
+    const vEl = vStage.querySelector('video');
+    vEl.onerror = () => renderInteractiveVideoFallback();
+    return;
+  }
+
+  // Default: try local video-cv.mp4 in project folder, fallback to interactive preview deck if not uploaded yet
+  vStage.innerHTML = `<video src="${VIDEO_CV_CONFIG.localFile}" controls autoplay playsinline poster="photo.jpg"></video>`;
+  vDownloadBtn.href = VIDEO_CV_CONFIG.localFile;
+  const videoEl = vStage.querySelector('video');
+  videoEl.onerror = () => renderInteractiveVideoFallback();
+}
+
+document.querySelectorAll('.open-video-cv').forEach(btn => {
+  btn.addEventListener('click', () => {
+    vModal.classList.add('open');
+    loadVideoSource();
+  });
+});
+
+function closeVideoModal() {
+  vModal.classList.remove('open');
+  vStage.innerHTML = '';
+}
+document.getElementById('close-video-cv').onclick = closeVideoModal;
+vModal.addEventListener('click', e => {
+  if (e.target === vModal) closeVideoModal();
+});
+
+document.getElementById('apply-gdrive-btn').onclick = () => {
+  const val = gdriveInput.value.trim();
+  try { localStorage.setItem('enamul_video_cv_url', val); } catch (e) {}
+  loadVideoSource(val);
+};
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    lb.classList.remove('open');
+    if (vModal.classList.contains('open')) closeVideoModal();
+  }
+});
+
+// Animated counters (<= 550ms)
+function count(el) {
+  const to = +el.dataset.to, suf = el.dataset.suf || '';
+  if (prefersReducedMotion) {
+    el.textContent = to + suf;
+    return;
+  }
+  let t0 = null;
+  const step = ts => {
+    t0 = t0 || ts;
+    const p = Math.min((ts - t0) / 550, 1);
+    el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))) + suf;
+    if (p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+// Scroll reveal
+const io = (!prefersReducedMotion && 'IntersectionObserver' in window)
+  ? new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        e.target.querySelectorAll('[data-to]').forEach(count);
+        io.unobserve(e.target);
+      }
+    }), { threshold: 0.12 })
+  : null;
+
+document.querySelectorAll('.rv').forEach(el => {
+  if (io) {
+    io.observe(el);
+  } else {
+    el.classList.add('in');
+    el.querySelectorAll('[data-to]').forEach(b => b.textContent = b.dataset.to + (b.dataset.suf || ''));
+  }
+});
+</script>
+</body>
+</html>
